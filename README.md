@@ -1,7 +1,5 @@
 <h1 align="center">
-  - I'm currently working on **WoW addons, backend APIs and retro-inspired game systems**
-- I'm currently learning **Game development, Lua scripting and software architecture**
-
+  - I'm currently working on WoW addons andbackend APIs 
 </h1>
 
 
