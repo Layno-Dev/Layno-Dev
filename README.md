@@ -1,9 +1,9 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F59E0B&center=true&vCenter=true&random=false&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Diego" alt="Typing SVG" />
+  - I'm currently working on **WoW addons, backend APIs and retro-inspired game systems**
+- I'm currently learning **Game development, Lua scripting and software architecture**
+
 </h1>
 
-- I'm currently working on **WoW addons, backend APIs and retro-inspired game systems**
-- I'm currently learning **Game development, Lua scripting and software architecture**
 
 ## About Me
 
