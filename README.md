@@ -1,5 +1,5 @@
 <h1 align="center">
-  - I'm currently working on WoW addons andbackend APIs 
+  - I'm currently working on WoW addons and backend APIs 
 </h1>
 
 
