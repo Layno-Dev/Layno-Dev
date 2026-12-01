@@ -29,7 +29,18 @@ Computer Science student who enjoys understanding how systems work, from backend
 
 ## Featured Projects
 
-### [CharacterExporter-Anniversary](https://github.com/Layno-Dev/CharacterExporter-Anniversary)
+### 📖 [Grimorio](https://github.com/Layno-Dev/Grimorio)
+A keyboard-first keybinding addon for **WoW Forever**: open the book, see your whole keyboard, click a key and pick what it does (spells, items, macros, mounts or game functions). Classic WoW look, English and Spanish.
+
+![WoW Forever](https://img.shields.io/badge/WoW-Forever-f5c342?style=flat&logo=battle.net&logoColor=white) ![Release](https://img.shields.io/github/v/release/Layno-Dev/Grimorio?style=flat&color=d4af37) ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white) ![EN | ES](https://img.shields.io/badge/locales-EN%20%7C%20ES-blueviolet?style=flat)
+
+<p align="center">
+  <a href="https://github.com/Layno-Dev/Grimorio">
+    <img src="https://raw.githubusercontent.com/Layno-Dev/Grimorio/main/docs/screenshot-book.png" alt="Grimorio in game" width="90%" />
+  </a>
+</p>
+
+### ⚔️ [CharacterExporter-Anniversary](https://github.com/Layno-Dev/CharacterExporter-Anniversary)
 A World of Warcraft addon for TBC Anniversary that exports your character's data with a single command.
 
 ---
